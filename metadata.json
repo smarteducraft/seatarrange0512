@@ -1,0 +1,6 @@
+{
+  "name": "시크릿 자리 배치",
+  "description": "교실에서 사용하는 제약 조건 기반 자리 배치 애플리케이션입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
